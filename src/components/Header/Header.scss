@@ -1,0 +1,58 @@
+.app-header {
+  width: 100%;
+  background: var(--white-500);
+  border-bottom: 1px solid var(--gray-200);
+  padding: 16px 12px;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 9px;
+  }
+
+  &__brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  &__icon {
+    background: var(--primary-color);
+    color: var(--white-500);
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__title {
+    font-weight: 600;
+  }
+
+  &__menu {
+    display: flex;
+    gap: 28px;
+    text-align: center;
+  }
+
+  &__menu-item {
+    text-decoration: none;
+    padding: 6px 4px;
+    color: var(--gray-500);
+    font-weight: 500;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      color: var(--primary-color);
+    }
+
+    &--active {
+      color: var(--primary-color);
+      border-bottom: 2px solid var(--primary-color);
+    }
+  }
+}

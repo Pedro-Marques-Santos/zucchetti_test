@@ -1,0 +1,14 @@
+.app-search-input {
+  .MuiOutlinedInput-root {
+    height: 34px;
+    border-radius: var(--border-radius);
+  }
+
+  input {
+    padding: 4px 4px;
+  }
+
+  &__icon {
+    color: var(--gray-300);
+  }
+}

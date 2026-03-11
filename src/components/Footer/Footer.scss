@@ -1,0 +1,33 @@
+.app-footer {
+  margin-top: auto;
+  background-color: var(--white-500);
+  padding: 24px 14px;
+  border-top: 1px solid var(--gray-200);
+
+  &__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+  }
+
+  &__brand {
+    h3 {
+      margin: 0;
+      font-size: 18px;
+    }
+
+    p {
+      margin-top: 4px;
+      font-size: 14px;
+      color: var(--gray-400);
+    }
+  }
+
+  &__bottom {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--gray-400);
+  }
+}

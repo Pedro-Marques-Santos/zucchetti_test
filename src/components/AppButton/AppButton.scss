@@ -1,0 +1,11 @@
+.app-button {
+  height: 34px;
+
+  &__icon {
+    svg {
+      font-size: inherit;
+      display: flex;
+      margin-right: 5px;
+    }
+  }
+}

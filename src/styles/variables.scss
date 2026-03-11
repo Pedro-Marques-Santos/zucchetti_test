@@ -1,0 +1,69 @@
+$primary-color: #4051b5;
+$secondary-color: #3343a0;
+
+$text-color: #333;
+$background-color:#f6f9fc;;
+
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+
+$black-450: #0000001f;
+
+$white-500: #ffffff;
+$white-550: #fcfcfd;
+$white-600: #f2f4f7;
+
+$green-400: #2BAB6B;
+
+$blue-900: #101828;
+
+$gray-200: #E4E8ED;
+$gray-250: #eaecf0;
+$gray-300: #9ca3af;
+$gray-400: #666;
+$gray-450: #575757;
+
+$dark-blue-200: #98a2b3;
+$dark-blue-300: #667085;
+$dark-blue-350: #697785;
+$dark-blue-400: #626ead;
+$dark-blue-600: #475467;
+
+$border-radius: 9px;
+
+:root {
+  --primary-color: #{$primary-color};
+  --secondary-color: #{$secondary-color};
+
+  --dark-blue-200: #{$dark-blue-200};
+  --dark-blue-300: #{$dark-blue-300};
+  --dark-blue-350: #{$dark-blue-350};
+  --dark-blue-400: #{$dark-blue-400};
+  --dark-blue-600: #{$dark-blue-600};
+
+  --blue-800: #{$blue-900};
+
+  --black-450: #{$black-450};
+
+  --text-color: #{$text-color};
+  --background-color: #{$background-color};
+
+  --spacing-sm: #{$spacing-sm};
+  --spacing-md: #{$spacing-md};
+  --spacing-lg: #{$spacing-lg};
+
+  --white-500: #{$white-500};
+  --white-550: #{$white-550};
+  --white-600: #{$white-600};
+
+  --green-400: #{$green-400};
+
+  --gray-200: #{$gray-200};
+  --gray-250: #{$gray-250};
+  --gray-300: #{$gray-300};
+  --gray-400: #{$gray-400};
+  --gray-450: #{$gray-450};
+
+  --border-radius: #{$border-radius};
+}
